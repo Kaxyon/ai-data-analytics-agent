@@ -10,6 +10,7 @@ def build_insight_prompt(
     """
     Build a structured prompt for the LLM using analytics outputs
     """
+    dataset_info = eda.get("dataset", {})
 
     prompt = f"""
 You are a senior data analyst.
@@ -22,11 +23,11 @@ Your task:
 - If unsure, say so clearly
 
 ### Dataset Overview
-Rows: {eda.get("rows")}
-Columns: {eda.get("columns")}
+Rows: {dataset_info.get("rows")}
+Columns: {dataset_info.get("columns")}
 
 ### Missing Values
-{eda.get("missing_values")}
+{dataset_info.get("missing_values")}
 
 ### Trend Analysis
 Overall trend: {trends.get("trend")}

@@ -1,2 +1,16 @@
 .env
-.env
+.env.*
+!.env.example
+
+data/app.db
+data/*.db
+data/app.db.bak
+data/uploads/*
+!data/uploads/.keep
+
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+.next/
+*.log

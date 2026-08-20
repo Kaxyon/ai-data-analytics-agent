@@ -1,0 +1,80 @@
+[
+  {
+    "id": "A1",
+    "category": "Dataset understanding",
+    "question": "How many rows and columns does the dataset contain?",
+    "status": "llm_error",
+    "expected_tools": [
+      "profile_dataset"
+    ],
+    "actual_tools": [],
+    "tool_selection_score": null,
+    "answer_accuracy": null,
+    "grounding_score": null,
+    "hallucination_score": null,
+    "recovery_score": null,
+    "latency_sec": 0.06785297393798828,
+    "llm_calls": 1,
+    "tool_calls_count": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "baseline": {
+      "status": "llm_error",
+      "answer_accuracy": null,
+      "hallucination_score": null,
+      "latency_sec": 0.0030851364135742188
+    }
+  },
+  {
+    "id": "A2",
+    "category": "Dataset understanding",
+    "question": "Which columns contain missing values?",
+    "status": "llm_error",
+    "expected_tools": [
+      "profile_dataset"
+    ],
+    "actual_tools": [],
+    "tool_selection_score": null,
+    "answer_accuracy": null,
+    "grounding_score": null,
+    "hallucination_score": null,
+    "recovery_score": null,
+    "latency_sec": 0.002277851104736328,
+    "llm_calls": 1,
+    "tool_calls_count": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "baseline": {
+      "status": "llm_error",
+      "answer_accuracy": null,
+      "hallucination_score": null,
+      "latency_sec": 0.0016698837280273438
+    }
+  },
+  {
+    "id": "A3",
+    "category": "Dataset understanding",
+    "question": "Which columns are categorical?",
+    "status": "llm_error",
+    "expected_tools": [
+      "profile_dataset"
+    ],
+    "actual_tools": [],
+    "tool_selection_score": null,
+    "answer_accuracy": null,
+    "grounding_score": null,
+    "hallucination_score": null,
+    "recovery_score": null,
+    "latency_sec": 0.0020799636840820312,
+    "llm_calls": 1,
+    "tool_calls_count": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "baseline": {
+      "status": "llm_error",
+      "answer_accuracy": null,
+      "hallucination_score": null,
+      "latency_sec": 0.00160980224609375
+    }
+  }
+]

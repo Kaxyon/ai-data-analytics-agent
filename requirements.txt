@@ -7,3 +7,10 @@ openai
 matplotlib
 groq
 python-dotenv
+fastapi
+uvicorn
+python-multipart
+pydantic
+alembic==1.19.1
+psycopg==3.3.4
+psycopg-binary==3.3.4

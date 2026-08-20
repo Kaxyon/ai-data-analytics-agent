@@ -1,0 +1,20 @@
+{
+  "questions": 3,
+  "evaluated": 0,
+  "rate_limit_failures": 0,
+  "agent_failures": 0,
+  "tool_selection_accuracy": 0.0,
+  "answer_accuracy": 0.0,
+  "grounding_rate": 0.0,
+  "recovery_rate": 0.0,
+  "average_latency": 0.024070262908935547,
+  "average_tool_calls": 0.0,
+  "average_cache_hits": 0.0,
+  "average_cache_misses": 0.0,
+  "baseline_comparison": {
+    "agent_accuracy": 0.0,
+    "baseline_accuracy": 0.0,
+    "agent_hallucination": 0.0,
+    "baseline_hallucination": 0.0
+  }
+}

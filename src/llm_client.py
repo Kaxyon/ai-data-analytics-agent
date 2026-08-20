@@ -49,3 +49,24 @@ def generate_insights(prompt: str) -> str:
         
     except Exception as e:
         return f"Error generating insights: {e}"
+
+def chat_with_tools(messages: list, tools: list = None, model: str = "openai/gpt-oss-120b"):
+    """
+    Generic chat interface for agent loop, supporting tool calls.
+    Returns the message object which may contain tool_calls.
+    """
+    try:
+        kwargs = {
+            "model": model,
+            "messages": messages,
+            "temperature": 0.1,
+            "max_tokens": 1024
+        }
+        if tools:
+            kwargs["tools"] = tools
+            kwargs["tool_choice"] = "auto"
+
+        response = client.chat.completions.create(**kwargs)
+        return response.choices[0].message
+    except Exception as e:
+        raise RuntimeError(f"Error communicating with LLM: {e}")
